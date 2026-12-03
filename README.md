@@ -1,4 +1,4 @@
-🚀 Demo online:
+🚀 Versão online:
 [https://senhor-white.github.io/SmartCheck/](https://senhor-white.github.io/SmartCheck/)
 
 💾 Os dados são salvos no navegador (localStorage).
